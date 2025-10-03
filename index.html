@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whipping Cream Sorry Site</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Fredoka One', 'cursive'],
+            },
+            colors: {
+              'milk-white': '#FFFFFF',
+              'butter-yellow': '#FFD166',
+              'pastel-blue': '#A8DADC',
+              'soft-pink': '#FFB6C1',
+            },
+            keyframes: {
+              'spin-slow': {
+                '0%, 100%': { transform: 'rotate(0deg) scale(1.5)' },
+                '50%': { transform: 'rotate(180deg) scale(1.6)' },
+              },
+              'typewriter': {
+                  'from': { 'width': '0' },
+                  'to': { 'width': '100%' }
+              },
+              'blink-caret': {
+                  'from, to': { 'border-color': 'transparent' },
+                  '50%': { 'border-color': 'orange' }
+              },
+              'drop': {
+                '0%': { transform: 'translateY(-100%)', opacity: 1 },
+                '100%': { transform: 'translateY(100vh)', opacity: 1 },
+              },
+              'confetti-fall': {
+                '0%': { transform: 'translateY(-10%) scale(1)', opacity: 1 },
+                '100%': { transform: 'translateY(110vh) scale(0.5)', opacity: 0 }
+              },
+              'jiggle': {
+                '0%, 100%': { transform: 'rotate(-1deg)' },
+                '50%': { transform: 'rotate(1deg)' }
+              },
+              'fadeIn': {
+                'from': { opacity: 0, transform: 'translateY(1rem)' },
+                'to': { opacity: 1, transform: 'translateY(0)' },
+              }
+            },
+            animation: {
+              'spin-slow': 'spin-slow 20s linear infinite',
+              'typewriter': 'typewriter 2s steps(40, end), blink-caret .75s step-end infinite',
+              'drop': 'drop 3s linear',
+              'confetti-fall': 'confetti-fall 5s linear infinite',
+              'jiggle': 'jiggle 0.5s ease-in-out infinite',
+              'fadeIn': 'fadeIn 1s ease-out forwards',
+            }
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
